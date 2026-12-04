@@ -216,3 +216,108 @@
 <img width="99" height="56" alt="tumblr_inline_om9m6y9GqS1sl4v1e_500" src="https://github.com/user-attachments/assets/ed34d27f-7d85-4391-a5c1-d0def90a30f2" />
 <img width="99" height="56" alt="1000016747" src="https://github.com/user-attachments/assets/8f2c9eb2-cb5b-42b2-99f0-32a2b5904d96" />
 <img width="99" height="56" alt="1000016735" src="https://github.com/user-attachments/assets/104a9996-7e5b-4904-9c28-d5b484a2c063" />
+
+
+
+
+
+
+<img width="99" height="56" alt="Tumblr_l_85563380082107" src="https://github.com/user-attachments/assets/ab5968f1-423c-4048-aea0-7be429aeb927" />
+<img width="99" height="56" alt="Tumblr_l_85331855319350" src="https://github.com/user-attachments/assets/04c35b40-4707-4d46-bc77-99c7cfe9ea81" />
+<img width="99" height="56" alt="Tumblr_l_85328504635083" src="https://github.com/user-attachments/assets/5cba61a3-4efb-4e61-8d9b-c5fe0c249bbf" />
+<img width="99" height="56" alt="Tumblr_l_85316766816053" src="https://github.com/user-attachments/assets/0e62d19d-1232-4c74-a666-eaf148cd395a" />
+<img width="99" height="56" alt="Tumblr_l_84718909192327" src="https://github.com/user-attachments/assets/bdef8347-7426-4e06-80c5-e85c605f603c" />
+<img width="99" height="56" alt="Tumblr_l_84656093043026" src="https://github.com/user-attachments/assets/448663d9-9602-4aef-a826-28e56f4f1b36" />
+<img width="99" height="56" alt="Tumblr_l_84644382319534" src="https://github.com/user-attachments/assets/12000247-ba52-4b61-9571-869f0294d4ce" />
+<img width="99" height="56" alt="Tumblr_l_84612318177711" src="https://github.com/user-attachments/assets/2d22fbcf-d786-469d-b710-e6da2a93d3ce" />
+<img width="99" height="56" alt="Tumblr_l_83060275685436" src="https://github.com/user-attachments/assets/cad77d64-7236-4b60-85dd-b12ac5ca3d6f" />
+<img width="99" height="56" alt="Tumblr_l_82843831354553" src="https://github.com/user-attachments/assets/d134a7a8-62c5-4eac-801d-51a1dbf2f711" />
+<img width="99" height="56" alt="Tumblr_l_82644220854157" src="https://github.com/user-attachments/assets/6cec270d-525f-48e3-83b4-0b8f9b8a1c8f" />
+<img width="99" height="56" alt="Tumblr_l_82637888089431" src="https://github.com/user-attachments/assets/6c10f60a-413b-467d-9c48-b04bb838a86e" />
+<img width="99" height="56" alt="Tumblr_l_82636242777124" src="https://github.com/user-attachments/assets/d1051d82-da57-4156-a22f-f4e8f6112885" />
+<img width="99" height="56" alt="Tumblr_l_82536851754695" src="https://github.com/user-attachments/assets/4d1894a6-29f4-4313-b0b8-e93e233e36a1" />
+<img width="99" height="56" alt="Tumblr_l_82534176266159" src="https://github.com/user-attachments/assets/2b8702ab-8de5-41be-9329-adeca1c493cd" />
+<img width="99" height="56" alt="Tumblr_l_82530802669546" src="https://github.com/user-attachments/assets/49084549-e159-4c75-8163-27bc0cfe8520" />
+<img width="99" height="56" alt="Tumblr_l_82528901069047" src="https://github.com/user-attachments/assets/012259e6-dea2-4671-9921-1077f2e7545d" />
+<img width="99" height="56" alt="Tumblr_l_82420884854586" src="https://github.com/user-attachments/assets/b0c768da-443a-4d31-ad3f-4ec45d7a3de2" />
+<img width="99" height="56" alt="Tumblr_l_82371068489468" src="https://github.com/user-attachments/assets/dcf6ee96-ac52-4e9b-88ad-1a1fba8abc2b" />
+<img width="99" height="56" alt="Tumblr_l_82357028770170" src="https://github.com/user-attachments/assets/cb4511dd-dc18-4932-8a8d-4a8c4a31c947" />
+<img width="99" height="56" alt="Tumblr_l_82244335986904" src="https://github.com/user-attachments/assets/6c1c3cc0-3cc6-4342-bac2-b2ced1d1e9d0" />
+<img width="99" height="56" alt="Tumblr_l_82237198642333" src="https://github.com/user-attachments/assets/65687780-2333-427d-8ffe-aa5d4382ab5e" />
+<img width="99" height="56" alt="tumblr_inline_os633x0RxH1u5rvwj_500" src="https://github.com/user-attachments/assets/a0d8f00e-7f95-4c75-b9b4-967909aa1668" />
+<img width="99" height="56" alt="thebread_2" src="https://github.com/user-attachments/assets/5eb5f637-279b-4423-91b4-edeae7543710" />
+<img width="99" height="56" alt="red_gamtav_stamp_by_strider_stamps_db9c8kz" src="https://github.com/user-attachments/assets/a7032abf-5883-4e07-a8fa-ec77e727338f" />
+<img width="99" height="56" alt="k40" src="https://github.com/user-attachments/assets/449afe2a-b487-45b6-b422-77f19fac704e" />
+<img width="99" height="56" alt="i5Jzoh converse-fan-by-spitfire19er-d1bl2t3-fullview" src="https://github.com/user-attachments/assets/c9f8eb89-06fe-4859-9e64-948e8c7589fc" />
+<img width="99" height="56" alt="HOxOF1bNiG" src="https://github.com/user-attachments/assets/aeb2fabc-0e50-4556-8f1c-db9543737463" />
+<img width="99" height="56" alt="emoticon" src="https://github.com/user-attachments/assets/149d6a02-d80b-4c63-8f0a-ed8ed79f8bdf" />
+<img width="99" height="56" alt="eacd9413_original" src="https://github.com/user-attachments/assets/caea5340-7bcc-4986-813a-5007a61e0949" />
+<img width="99" height="56" alt="ddd6ylf-80cf23a7-3345-441f-ad21-666cbe4c9614" src="https://github.com/user-attachments/assets/7b186235-a350-4b12-a854-4b246611904f" />
+<img width="99" height="56" alt="d8d5wyr-34b7e897-62e2-4553-8080-877abef4d284" src="https://github.com/user-attachments/assets/10047569-b9d8-411c-9036-57cfa2a4e520" />
+<img width="99" height="56" alt="d3gixfc-c299b561-ce37-4bb4-8775-464f93eb1bb4" src="https://github.com/user-attachments/assets/87923e4e-5890-4c4e-ac4a-2a344ea3cf7c" />
+<img width="99" height="56" alt="d3fsao1-464b624b-4d0a-4038-87b0-48330ebc45f8" src="https://github.com/user-attachments/assets/e6ac725a-8729-4a0f-9957-b695ec892cfd" />
+<img width="99" height="56" alt="c64032459192d07d76264d6a7c7c85d1a7a535dc pnj" src="https://github.com/user-attachments/assets/7f8abb31-4356-4e1d-8a82-129248a4592c" />
+<img width="99" height="56" alt="applebarrel_3" src="https://github.com/user-attachments/assets/85a55a29-22d3-49de-9344-4ff9335428c9" />
+<img width="99" height="56" alt="a9" src="https://github.com/user-attachments/assets/b34b44b7-b58a-46d0-a49e-4167be64c84d" />
+<img width="99" height="56" alt="1000016882" src="https://github.com/user-attachments/assets/8ed35ee9-a6a5-4b5b-867a-8c780aa2a9a1" />
+<img width="99" height="56" alt="1000016879" src="https://github.com/user-attachments/assets/879f9983-fede-4962-9b64-147aa50f9681" />
+<img width="99" height="56" alt="1000016873" src="https://github.com/user-attachments/assets/740b1a4e-32df-47ee-9457-80e647cb0f47" />
+<img width="99" height="56" alt="1000016870" src="https://github.com/user-attachments/assets/8ea4be0f-e9b5-4827-92ae-a9206f8a1603" />
+<img width="99" height="56" alt="1000016855" src="https://github.com/user-attachments/assets/b2b53146-aa52-4178-b3d0-4b5ab92d7e5c" />
+<img width="99" height="56" alt="1000016828" src="https://github.com/user-attachments/assets/11de04bb-d938-40a2-896f-4ab45960f52f" />
+<img width="99" height="56" alt="1000016807" src="https://github.com/user-attachments/assets/16f02b25-ce64-4076-a2c1-eb7eec93357d" />
+<img width="99" height="56" alt="1000016804" src="https://github.com/user-attachments/assets/cccf76f8-d5af-4bad-a5af-c9455cb04bf7" />
+<img width="99" height="56" alt="1000016801" src="https://github.com/user-attachments/assets/3e314062-4fe1-4eb9-b267-86f6333a664c" />
+<img width="99" height="56" alt="1000016780" src="https://github.com/user-attachments/assets/9d9947f7-8772-4bae-9e1e-bb2cf0ba3af1" />
+<img width="99" height="56" alt="1000016750" src="https://github.com/user-attachments/assets/7640b7f4-f849-4c4f-b072-1d3f9e236b7f" />
+<img width="99" height="56" alt="1000016726" src="https://github.com/user-attachments/assets/1841da90-7683-4304-9b75-0cdad13a8e62" />
+<img width="99" height="56" alt="1000016690" src="https://github.com/user-attachments/assets/9e9bddfd-58e6-45fa-b939-d347ff6b3704" />
+<img width="99" height="56" alt="1000016689" src="https://github.com/user-attachments/assets/70fa13bb-35d7-4168-901b-a77c7f47e166" />
+<img width="99" height="56" alt="1000016688" src="https://github.com/user-attachments/assets/ab57641e-715e-4603-ba9f-157b5e0dc353" />
+<img width="99" height="56" alt="1000016687" src="https://github.com/user-attachments/assets/1f94a4b2-8ef1-4888-beee-0000c65cb360" />
+<img width="99" height="56" alt="1000016686" src="https://github.com/user-attachments/assets/654e37d4-5790-49a3-8697-3506b2788c1e" />
+<img width="99" height="56" alt="925031df32169f8263cd606794a2d039591bb410 gifv" src="https://github.com/user-attachments/assets/0c9719b7-275e-452f-a5fd-034e2895f549" />
+<img width="99" height="56" alt="8716f4a5d2c4e10074a6d075b8e7a36f0a09080b pnj" src="https://github.com/user-attachments/assets/ec451ec8-873b-4d7f-b20f-358b4003c85c" />
+<img width="99" height="56" alt="682facd922c1813136906cf514d66002cd05ff46 gifv" src="https://github.com/user-attachments/assets/83e988b3-b8dd-4019-a2d1-9483b3b7f948" />
+<img width="99" height="56" alt="Untitled97_20261130231746" src="https://github.com/user-attachments/assets/9f7f5b52-5ca5-4384-b412-a2517cbcf47f" />
+<img width="99" height="56" alt="Untitled97_20261130230301" src="https://github.com/user-attachments/assets/2280e89e-84f8-45c2-ae72-0754155c9780" />
+<img width="99" height="56" alt="Untitled97_20261130230202" src="https://github.com/user-attachments/assets/2db82c49-f076-4c8d-b581-42351c3688e0" />
+<img width="99" height="56" alt="Untitled97_20261130230112" src="https://github.com/user-attachments/assets/811eadeb-4aeb-48a0-a06a-6822cc91448c" />
+<img width="99" height="56" alt="Untitled97_20261130230049" src="https://github.com/user-attachments/assets/240861bf-6a46-4884-a4a4-a021fc3c863d" />
+<img width="99" height="56" alt="Untitled97_20261130230031" src="https://github.com/user-attachments/assets/56036da7-db1e-442e-b8d5-4be462fae3df" />
+<img width="99" height="56" alt="Untitled97_20261130225816" src="https://github.com/user-attachments/assets/525b7819-f589-4159-9656-b3fc97383ef3" />
+<img width="99" height="56" alt="Untitled97_20261130225606" src="https://github.com/user-attachments/assets/a45df0c6-373b-4c3f-80b4-9fed3384fa44" />
+<img width="99" height="56" alt="Untitled97_20261130225541" src="https://github.com/user-attachments/assets/b8501f29-cb12-4dd4-b4fd-05e68668a5f2" />
+<img width="99" height="56" alt="Untitled97_20261130225447" src="https://github.com/user-attachments/assets/c616c2fa-f706-46c9-aa13-a9f6c118f3a3" />
+<img width="99" height="56" alt="Untitled95_20261130165640" src="https://github.com/user-attachments/assets/1432ef05-40b0-4308-8e0d-f4a3878df667" />
+<img width="99" height="56" alt="Untitled95_20261130165629" src="https://github.com/user-attachments/assets/af6e4e7a-5692-4f89-bd44-0d84cad066fc" />
+<img width="99" height="56" alt="Untitled95_20261130165620" src="https://github.com/user-attachments/assets/87bcbc69-c5ec-4005-afa8-a7e392adbdbb" />
+<img width="99" height="56" alt="Untitled95_20261130165546" src="https://github.com/user-attachments/assets/8dc059c0-59a3-4bfc-8777-0f429eddf577" />
+<img width="99" height="56" alt="Untitled95_20261130164932" src="https://github.com/user-attachments/assets/4944a673-a0ed-4ed2-bd31-6d1617659b36" />
+<img width="99" height="56" alt="Untitled95_20261130164543" src="https://github.com/user-attachments/assets/7c53804d-e41b-4256-a299-2287f171a033" />
+<img width="99" height="56" alt="Untitled95_20261130164422" src="https://github.com/user-attachments/assets/3565a8de-cec4-4de3-b672-466845c03bdb" />
+<img width="99" height="56" alt="Untitled95_20261130164229" src="https://github.com/user-attachments/assets/791abdce-862b-44a2-a2c4-e88ba40f8b99" />
+<img width="99" height="56" alt="Untitled95_20261130163654" src="https://github.com/user-attachments/assets/fd913d04-7fef-48b0-826d-c8c1f51be01d" />
+<img width="99" height="56" alt="Untitled95_20261130163613" src="https://github.com/user-attachments/assets/24dd8096-c4b1-46e6-ae26-26c6620d0d8f" />
+<img width="99" height="56" alt="Untitled95_20261130163524" src="https://github.com/user-attachments/assets/845e21a9-7574-4544-b4f5-7184365e5d82" />
+<img width="99" height="56" alt="Tumblr_l_1431771497065688" src="https://github.com/user-attachments/assets/8d7f9975-f9b2-4a72-b74c-16b9c88448bf" />
+<img width="99" height="56" alt="Tumblr_l_425264744846096" src="https://github.com/user-attachments/assets/a441541b-9c80-4318-b884-c0fec01fbd91" />
+<img width="99" height="56" alt="Tumblr_l_425254114415219" src="https://github.com/user-attachments/assets/31ba7b26-a48c-4bdb-8f69-31aea8c6c2b7" />
+<img width="99" height="56" alt="Tumblr_l_425239603344037" src="https://github.com/user-attachments/assets/edf4b144-8ec9-4f47-a08a-dc64edcda4d4" />
+<img width="99" height="56" alt="Tumblr_l_404076501546674" src="https://github.com/user-attachments/assets/44be2979-9ffd-4581-b39a-1427fb976235" />
+<img width="99" height="56" alt="Tumblr_l_404074988283675" src="https://github.com/user-attachments/assets/a35d730a-a322-4563-a8ee-8dd1c0628d98" />
+<img width="99" height="56" alt="Tumblr_l_402861860891927" src="https://github.com/user-attachments/assets/d0deac58-afe8-44d0-9322-07bc0d2e5ee6" />
+<img width="99" height="56" alt="Tumblr_l_402858476426776" src="https://github.com/user-attachments/assets/c72760cb-bc8e-453c-9bd4-13535047f4b1" />
+<img width="99" height="56" alt="Tumblr_l_402855064900086" src="https://github.com/user-attachments/assets/72597e8e-5693-4f6f-9227-d7482d491184" />
+<img width="99" height="56" alt="Tumblr_l_402853416597895" src="https://github.com/user-attachments/assets/b8597c47-0623-4915-945f-771b197d7c59" />
+<img width="99" height="56" alt="Tumblr_l_402827151058106" src="https://github.com/user-attachments/assets/dee8d7ce-e23d-4138-992d-5141d4d38d80" />
+<img width="99" height="56" alt="Tumblr_l_402824324718069" src="https://github.com/user-attachments/assets/19970d8a-6020-4114-8eb1-f9af1e9b966f" />
+<img width="99" height="56" alt="Tumblr_l_402822998717570" src="https://github.com/user-attachments/assets/6e0d4321-a433-4629-a644-37fee3075b97" />
+<img width="99" height="56" alt="Tumblr_l_402821569972456" src="https://github.com/user-attachments/assets/61321a0f-3196-4467-abb4-b4f99895a723" />
+<img width="99" height="56" alt="Tumblr_l_402800153861587" src="https://github.com/user-attachments/assets/fc9cc0a9-c3b4-48d0-a00c-e114f44b1745" />
+<img width="99" height="56" alt="Tumblr_l_402796642275935" src="https://github.com/user-attachments/assets/f453795f-3b3e-4508-8f33-129719c9aa54" />
+<img width="99" height="56" alt="Tumblr_l_402716119411647" src="https://github.com/user-attachments/assets/4ff3a3ce-f8b0-48d6-ae54-bf3195b671ad" />
+<img width="99" height="56" alt="Tumblr_l_402712648244495" src="https://github.com/user-attachments/assets/83784df6-b8cc-46f8-a4df-3a88116e5427" />
+<img width="99" height="56" alt="Tumblr_l_402701257631427" src="https://github.com/user-attachments/assets/a3732e22-d79f-42a6-92a0-3acee6017019" />
+<img width="99" height="56" alt="Tumblr_l_402700020621312" src="https://github.com/user-attachments/assets/6dc7209a-b5b0-45ee-8d30-334c1ff48701" />
+<img width="99" height="56" alt="Tumblr_l_402698656243890" src="https://github.com/user-attachments/assets/48df5f0e-4fa0-468a-914a-8be21cbef533" />
